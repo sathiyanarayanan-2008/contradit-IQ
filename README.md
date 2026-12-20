@@ -138,13 +138,13 @@ Executed via `npm run benchmark` against the deterministic engine:
 
 ---
 
-## Team Details (Editable in `/settings`)
+## Team Details (Duo — Editable in `/settings`)
 
 - **Team Name:** Team Hackers
 - **Institution:** Easwari Engineering College
 - **Department / Year:** Information Technology — Second Year
 - **Team Leader:** Sathiya Narayanan V S
-- **Team Members:** Varnika Sri S, Gokul J, Sindhiya Sridharan
+- **Team Member:** Varnika Sri S
 - **Target Submission:** December 20, 2026, 10:00 AM IST *(subject to official announcement)*
 
 ---

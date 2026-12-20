@@ -23,7 +23,7 @@ export const DEFAULT_TEAM_DETAILS: TeamDetails = {
   department: 'Information Technology',
   year: 'Second Year',
   teamLeader: 'Sathiya Narayanan V S',
-  members: ['Varnika Sri S', 'Gokul J', 'Sindhiya Sridharan'],
+  members: ['Varnika Sri S'],
   targetSubmission: 'December 20, 2026, 10:00 AM IST',
 };
 

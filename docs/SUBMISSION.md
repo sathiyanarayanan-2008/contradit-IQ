@@ -3,8 +3,8 @@
 **Hackathon:** DECODEP HACKDAY 2.0  
 **Track:** ForensicTech  
 **Problem Statement ID:** FOR07 — *Contradiction Hunter - Cross-Statement Fact Checker*  
-**Team:** Team Hackers (Easwari Engineering College, Information Technology, Second Year)  
-**Leader:** Sathiya Narayanan V S | **Members:** Varnika Sri S, Gokul J, Sindhiya Sridharan
+**Team:** Team Hackers (Easwari Engineering College, Information Technology, Second Year — Duo)  
+**Leader:** Sathiya Narayanan V S | **Member:** Varnika Sri S
 
 ---
 
